@@ -1,0 +1,9 @@
+{
+  "development": {
+    "username": "root",
+    "password": null,
+    "database": "mock_isa",
+    "host": "localhost",
+    "dialect": "mysql"
+  }
+}

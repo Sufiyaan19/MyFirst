@@ -1,0 +1,4 @@
+/* App specific overrides (kept minimal) */
+.app-header h1 { margin: 0; font-size: 20px; }
+.form-card h2 { margin: 0 0 8px; }
+.input { padding: 8px; }
